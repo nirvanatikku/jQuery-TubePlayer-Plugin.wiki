@@ -1,4 +1,3 @@
-
 ## v1.1.0 - Oct 1, 2012
 
 * Enabled ES5 'strict' mode
@@ -6,6 +5,7 @@
 * Multiple player support - appropriate randomization by use of GUIDs
 * Fix event handler binding on the player objects (both flash based and html5 enabled) - jQuery.tubeplayer.events
 * Perform appropriate cleanup when destroying tubeplayer
+* Added a tubeplayer debug console to help people debug issues & play with a basic tubeplayer example
 
 ## v1.0.4 - Nov 12, 2011
 
