@@ -1,1 +1,1 @@
-Welcome to the jQuery-TubePlayer-Plugin wiki!
+Demo: https://tikku.com/jquery-youtube-tubeplayer-plugin/demo/
